@@ -1,16 +1,15 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-**Markdown generator**
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+ I am a Postdoctoral Fellow in the ComNets at University of Bremen. My research interests lie in developing efficient IoT solutions that maintain reliable performance at runtime, even in the presence of system errors. As IoT technologies become increasingly integrated into diverse application domains, ensuring robustness and dependability is becoming a critical requirement. My work also explores the use of advanced computational models, particularly deep learning, for intelligent IoT applications. While these models offer strong capabilities in tasks such as object recognition, they typically require substantial computational resources, which limits their deployment on mobile and embedded platforms. I am therefore interested in addressing the challenges of running such models on highly resource-constrained devices, with a particular focus on energy efficiency, environmental sustainability, and data privacy.
+ This work is part of the the Priority Programme “Resilience in Connected Worlds – Mastering Failures, Over-load, Attacks, and the Unexpected (Resilient Worlds)” (SPP 2378) and funded by DFG. 
 
 How to edit your site's GitHub repository
 ------
@@ -19,6 +18,3 @@ Many people use a git client to create files on their local computer and then pu
 Example: editing a Markdown file for a talk
 ![Editing a Markdown file for a talk](/images/editing-talk.png)
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
